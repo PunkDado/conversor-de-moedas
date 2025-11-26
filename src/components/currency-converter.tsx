@@ -8,7 +8,7 @@ import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 import { ArrowRightLeft } from "lucide-react";
 
-const EXCHANGE_RATE_USD_BRL = 5.25;
+const EXCHANGE_RATE_USD_BRL = 5.33;
 
 export function CurrencyConverter() {
   const [currency1, setCurrency1] = useState<'USD' | 'BRL'>('USD');

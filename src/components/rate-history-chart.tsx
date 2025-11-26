@@ -13,6 +13,7 @@ const chartData = [
   { date: "2024-05-15", rate: 5.18 },
   { date: "2024-06-15", rate: 5.25 },
   { date: "2024-07-15", rate: 5.30 },
+  { date: "2024-08-15", rate: 5.33 },
 ];
 
 const chartConfig = {
