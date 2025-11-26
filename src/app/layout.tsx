@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'CâmbioFlex',
+  title: 'Conversor de Câmbio',
   description: 'Conversor de moedas USD/BRL em tempo real com histórico de taxas.',
 };
 

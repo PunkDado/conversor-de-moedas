@@ -8,7 +8,7 @@ export default function Home() {
       <header className="flex w-full max-w-6xl flex-col items-center justify-center p-8 pt-12 md:pt-16 gap-2">
         <h1 className="text-4xl md:text-5xl font-black text-primary flex items-center gap-3">
             <Landmark className="w-9 h-9 md:w-12 md:h-12" />
-            CâmbioFlex
+            Conversor de Câmbio
         </h1>
         <p className="text-muted-foreground text-center max-w-md">Seu conversor de moedas para Dólar e Real, rápido e confiável.</p>
       </header>
@@ -24,7 +24,7 @@ export default function Home() {
       </main>
       <footer className="w-full text-center p-4 md:p-6">
         <p className="text-sm text-muted-foreground">
-          © {new Date().getFullYear()} CâmbioFlex. Todos os direitos reservados.
+          © {new Date().getFullYear()} Conversor de Câmbio. Todos os direitos reservados.
         </p>
       </footer>
     </div>
